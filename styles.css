@@ -124,3 +124,52 @@
   margin-block: 24px;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
 }
+
+/* Homepage professional identity and story-first layout. */
+html{scroll-padding-top:105px}
+.nav{position:sticky;top:0;z-index:10;background:var(--bg);height:74px}
+.brand{letter-spacing:.035em;font-size:14px}
+.nav nav{align-items:center;gap:32px}
+.nav-resume{border-bottom:1px solid var(--accent);padding-bottom:4px}
+.hero{padding-top:62px}
+.hero-layout{grid-template-columns:minmax(0,1fr) 100px;gap:36px;align-items:start}
+.hero h1{font-size:clamp(49px,7vw,96px);line-height:1.04;margin:22px 0 16px;letter-spacing:-.07em}
+.hero-tagline{font-family:Manrope,sans-serif;font-size:clamp(26px,3.5vw,48px);font-weight:600;letter-spacing:-.06em;line-height:1.16;margin:0 0 24px}
+.hero-tagline em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
+.hero-portrait{width:100px;margin:0;justify-self:end}
+.hero-portrait img{width:100%;height:auto;aspect-ratio:5/6;border-radius:16px;object-fit:cover}
+.hero-interests{margin-top:26px}
+.hero-interests ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 18px}
+.hero-interests li{border:1px solid #cfd5cf;border-radius:30px;padding:8px 13px;font-size:12px}
+.internship{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;color:#3b5546;margin:0}
+.internship .dot{flex:none}
+.hero-actions{display:flex;gap:30px;flex-wrap:wrap}
+.hero-meta{margin-top:55px}
+.about{border-top:1px solid var(--line);padding-top:85px}
+.about-intro-copy .contact-links{margin-top:25px}
+.contact-links a{font-size:13px}
+.journey-photo{top:100px}
+@media(max-width:750px){
+  html{scroll-padding-top:115px}
+  .nav{height:auto;min-height:75px;flex-wrap:wrap;gap:8px;padding:10px 0;justify-content:space-between}
+  .nav nav{gap:18px}
+  .hero{padding-top:42px}
+  .hero-layout{grid-template-columns:minmax(0,1fr) 80px;gap:14px}
+  .hero-portrait{width:80px;margin:0}
+  .hero h1{font-size:clamp(35px,7.5vw,62px)}
+  .hero-tagline{font-size:clamp(24px,5vw,36px)}
+  .hero-meta{margin-top:40px}
+  .about{padding-top:65px}
+}
+@media(max-width:520px){
+  .nav nav{width:100%;justify-content:space-between;gap:6px;font-size:12px}
+  .hero-layout{position:relative;display:block}
+  .hero-portrait{position:absolute;top:0;right:0}
+  .hero-copy>.eyebrow,.hero h1{padding-right:90px}
+  .hero-copy>.eyebrow{font-size:10px;min-height:28px}
+  .hero h1{font-size:clamp(38px,10vw,54px);min-height:60px;margin-top:14px}
+  .hero-tagline{margin-top:18px}
+  .hero-actions{gap:18px}
+  .hero-explore{gap:10px}
+  .about-intro-copy h2{font-size:clamp(40px,11vw,53px)}
+}
